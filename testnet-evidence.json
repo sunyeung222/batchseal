@@ -1,0 +1,72 @@
+{
+  "public_key": "GA3A3GI7XWI5S3VBHBG6WDA6QRJB3R4AP6OUADRP4OW7DRHM5PDGC5T3",
+  "network": "testnet",
+  "txs": [
+    {
+      "batch_id": "DEMO-2026-001",
+      "record": {
+        "batch_id": "DEMO-2026-001",
+        "product": "clear aligner (synthetic demo)",
+        "material_lot": "TPU-DEMO-01",
+        "process": "thermoforming",
+        "qc": {
+          "thickness_mm": 0.75,
+          "result": "pass"
+        },
+        "synthetic": true
+      },
+      "record_hash": "71263e696c4e3be4f44356ce8d99e6dd7911174c4ff16a09a64ecf4f903f83b2",
+      "tx_hash": "72e167ea2ec9ad60cd3bbad18276eda26bff6682e80babd359d44cc42a762139",
+      "verify": {
+        "record_hash": "71263e696c4e3be4f44356ce8d99e6dd7911174c4ff16a09a64ecf4f903f83b2",
+        "onchain_hash": "71263e696c4e3be4f44356ce8d99e6dd7911174c4ff16a09a64ecf4f903f83b2",
+        "match": true,
+        "anchored_at": "2026-12-22T13:30:37Z"
+      }
+    },
+    {
+      "batch_id": "DEMO-2026-002",
+      "record": {
+        "batch_id": "DEMO-2026-002",
+        "product": "clear aligner (synthetic demo)",
+        "material_lot": "TPU-DEMO-02",
+        "process": "laser cutting",
+        "qc": {
+          "edge": "smooth",
+          "result": "pass"
+        },
+        "synthetic": true
+      },
+      "record_hash": "7fed68e515d17ced23774ddfdd7e4c4f09163db213f7008cb672e8aa1846590c",
+      "tx_hash": "f641c6f29bd4a6aea305931c6e1c1f677a3881bfa87ce8941bd55ac634ef3ed3",
+      "verify": {
+        "record_hash": "7fed68e515d17ced23774ddfdd7e4c4f09163db213f7008cb672e8aa1846590c",
+        "onchain_hash": "7fed68e515d17ced23774ddfdd7e4c4f09163db213f7008cb672e8aa1846590c",
+        "match": true,
+        "anchored_at": "2026-12-22T13:31:07Z"
+      }
+    },
+    {
+      "batch_id": "DEMO-2026-003",
+      "record": {
+        "batch_id": "DEMO-2026-003",
+        "product": "orthotic insole (synthetic demo)",
+        "material_lot": "EVA-DEMO-01",
+        "process": "3D printing",
+        "qc": {
+          "shore_a": 55,
+          "result": "pass"
+        },
+        "synthetic": true
+      },
+      "record_hash": "d55fda78679074d0a730d5883ff0dab240025e5638330582a8eb9f0bb88584d0",
+      "tx_hash": "b1e47c11290adf5a18eec916b60829f2fb60462f9f3ba80f06b567c6feec8aa3",
+      "verify": {
+        "record_hash": "d55fda78679074d0a730d5883ff0dab240025e5638330582a8eb9f0bb88584d0",
+        "onchain_hash": "d55fda78679074d0a730d5883ff0dab240025e5638330582a8eb9f0bb88584d0",
+        "match": true,
+        "anchored_at": "2026-12-22T13:31:32Z"
+      }
+    }
+  ]
+}
